@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1450d2">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231450d2'/%3E%3Cstop offset='1' stop-color='%2310a06d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='48' height='48' rx='14' fill='url(%23g)'/%3E%3Cpath d='M14 34v-6M21 34V23M28 34V18M35 34V13' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<title>NexoRecarga | Guía de recargas, vigencias y estado de línea móvil</title>
+<meta name="description" content="Información clara y ordenada para entender cómo funcionan las recargas telefónicas, revisar vigencias y consultar el estado de una línea móvil en el día a día.">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+<div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="NexoRecarga, ir al inicio">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="bmh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1450d2"/><stop offset="1" stop-color="#10a06d"/></linearGradient></defs>
+        <rect x="1" y="1" width="46" height="46" rx="14" fill="url(#bmh)"/>
+        <g class="bars" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M14 34v-6"/><path d="M21 34V23"/><path d="M28 34V18"/><path d="M35 34V13"/></g>
+      </svg>
+      <span class="brand-text">Nexo<b>Recarga</b></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+
+    <nav id="nav" class="nav" aria-label="Menú principal">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#recargas">Recargas</a>
+      <a href="index.html#vigencias">Vigencias</a>
+      <a href="index.html#estado">Estado de línea</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="index.html#contacto" class="btn btn-sm">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Guía práctica de telefonía móvil</span>
+        <h1>
+          <span class="line"><span>Entiende tus</span></span>
+          <span class="line"><span class="grad-text">recargas y vigencias</span></span>
+          <span class="line"><span>con más claridad</span></span>
+        </h1>
+        <p class="lead">Reunimos información ordenada para que conozcas cómo suele funcionar una recarga, cómo revisar la vigencia de tu saldo o paquete y qué significa cada estado de una línea móvil.</p>
+        <div class="hero-actions">
+          <a href="#recargas" class="btn">Ver cómo funciona
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contacto" class="btn btn-ghost">Hablar con nosotros</a>
+        </div>
+        <ul class="hero-badges">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>Lenguaje sencillo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>Contenido independiente</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>Atención en Bogotá</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="ring"></div>
+        <div class="ring r2"></div>
+        <svg class="hero-phone" viewBox="0 0 200 360">
+          <defs>
+            <linearGradient id="hp1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1450d2"/><stop offset="1" stop-color="#10a06d"/></linearGradient>
+            <linearGradient id="hp2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f9ff"/><stop offset="1" stop-color="#e9faf2"/></linearGradient>
+          </defs>
+          <rect x="6" y="6" width="188" height="348" rx="34" fill="#fff" stroke="url(#hp1)" stroke-width="6"/>
+          <rect x="18" y="20" width="164" height="320" rx="24" fill="url(#hp2)"/>
+          <rect x="76" y="28" width="48" height="8" rx="4" fill="#cfdcf5"/>
+          <g fill="url(#hp1)"><rect x="34" y="60" width="8" height="10" rx="2"/><rect x="46" y="56" width="8" height="14" rx="2"/><rect x="58" y="52" width="8" height="18" rx="2"/><rect x="70" y="48" width="8" height="22" rx="2"/></g>
+          <rect x="132" y="54" width="34" height="14" rx="4" fill="none" stroke="#1450d2" stroke-width="2"/><rect x="135" y="57" width="22" height="8" rx="2" fill="#10a06d"/>
+          <circle cx="100" cy="150" r="52" fill="none" stroke="#dbe7fb" stroke-width="12"/>
+          <circle cx="100" cy="150" r="52" fill="none" stroke="url(#hp1)" stroke-width="12" stroke-linecap="round" stroke-dasharray="250 327" transform="rotate(-90 100 150)">
+            <animate attributeName="stroke-dasharray" values="0 327;250 327;250 327" dur="4s" repeatCount="indefinite"/>
+          </circle>
+          <text x="100" y="146" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" fill="#0c2f86" font-weight="600">Vigencia</text>
+          <text x="100" y="166" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" fill="#08754f">activa</text>
+          <rect x="34" y="226" width="132" height="26" rx="10" fill="#fff" stroke="#dbe7fb"/><rect x="44" y="236" width="60" height="6" rx="3" fill="#1450d2"/><circle cx="150" cy="239" r="6" fill="#10a06d"/>
+          <rect x="34" y="260" width="132" height="26" rx="10" fill="#fff" stroke="#dbe7fb"/><rect x="44" y="270" width="80" height="6" rx="3" fill="#3d8bff"/><circle cx="150" cy="273" r="6" fill="#1fc98a"/>
+          <rect x="34" y="294" width="132" height="26" rx="10" fill="url(#hp1)"/><rect x="70" y="304" width="60" height="6" rx="3" fill="#fff"/>
+        </svg>
+        <div class="float-card c1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><div>Recarga<small>Paso a paso</small></div></div>
+        <div class="float-card c2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div>Vigencia<small>Fechas claras</small></div></div>
+        <div class="float-card c3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 4v16"/></svg></span><div>Estado de línea<small>Qué significa</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AVISO ============ -->
+  <div class="container reveal">
+    <div class="notice" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <p><strong>Sitio informativo e independiente.</strong> NexoRecarga no está vinculado a operadores de telefonía móvil. Las condiciones de cada recarga, paquete o plan las define tu proveedor. No te pediremos contraseñas, claves ni códigos de verificación por ningún medio.</p>
+    </div>
+  </div>
+
+  <!-- ============ SLIDER ============ -->
+  <section class="section" aria-labelledby="galeria-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Galería</span>
+        <h2 id="galeria-title">Tu línea móvil, <span class="grad-text">explicada en imágenes</span></h2>
+      </div>
+
+      <!--
+        CÓMO INSERTAR TUS IMÁGENES:
+        Coloca tus fotos directamente en la carpeta del proyecto con estos nombres:
+        slide1.jpg · slide2.jpg · slide3.jpg · slide4.jpg
+        Tamaño sugerido: 1600 x 700 px (horizontal). Si una imagen aún no existe,
+        se muestra un fondo degradado en su lugar. Puedes agregar más <figure class="slide">.
+      -->
+      <div class="slider reveal zoom" data-slider data-interval="6000" tabindex="0" aria-roledescription="carrusel" aria-label="Galería de imágenes">
+        <figure class="slide is-active" style="--fallback: linear-gradient(120deg,#0c2f86,#1450d2 55%,#10a06d)">
+          <img src="slide1.jpg" alt="Persona revisando el saldo de su teléfono móvil" loading="eager">
+          <svg class="slide-deco" viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2" opacity=".5"><circle cx="640" cy="170" r="90"/><circle cx="640" cy="170" r="140"/><circle cx="640" cy="170" r="190"/></g></svg>
+          <figcaption>
+            <span class="tag">Recargas</span>
+            <h3>Revisa cada paso antes de confirmar</h3>
+            <p>Verificar el número y el valor puede ayudarte a evitar inconvenientes.</p>
+          </figcaption>
+        </figure>
+        <figure class="slide" style="--fallback: linear-gradient(120deg,#08754f,#10a06d 45%,#1450d2)">
+          <img src="slide2.jpg" alt="Calendario con fechas de vigencia de un paquete móvil" loading="lazy">
+          <svg class="slide-deco" viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff" opacity=".35"><rect x="560" y="60" width="60" height="60" rx="12"/><rect x="640" y="60" width="60" height="60" rx="12"/><rect x="560" y="140" width="60" height="60" rx="12"/><rect x="640" y="140" width="60" height="60" rx="12"/><rect x="560" y="220" width="60" height="60" rx="12"/></g></svg>
+          <figcaption>
+            <span class="tag">Vigencias</span>
+            <h3>Conoce cuánto dura lo que activas</h3>
+            <p>Cada paquete o saldo puede tener una fecha de vencimiento distinta.</p>
+          </figcaption>
+        </figure>
+        <figure class="slide" style="--fallback: linear-gradient(120deg,#061844,#11409f 50%,#1fc98a)">
+          <img src="slide3.jpg" alt="Indicador de señal y estado de una línea móvil" loading="lazy">
+          <svg class="slide-deco" viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff" opacity=".35"><rect x="560" y="210" width="30" height="50" rx="6"/><rect x="605" y="170" width="30" height="90" rx="6"/><rect x="650" y="130" width="30" height="130" rx="6"/><rect x="695" y="90" width="30" height="170" rx="6"/></g></svg>
+          <figcaption>
+            <span class="tag">Estado de línea</span>
+            <h3>Mantén tu línea al día</h3>
+            <p>Entender el estado de tu línea te permite anticiparte a posibles restricciones.</p>
+          </figcaption>
+        </figure>
+        <figure class="slide" style="--fallback: linear-gradient(120deg,#1450d2,#3d8bff 40%,#08754f)">
+          <img src="slide4.jpg" alt="Asesoría presencial sobre telefonía móvil" loading="lazy">
+          <svg class="slide-deco" viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="3" opacity=".45"><path d="M520 260c60-120 160-120 220 0"/><path d="M560 260c40-70 100-70 140 0"/><circle cx="630" cy="120" r="34"/></g></svg>
+          <figcaption>
+            <span class="tag">Orientación</span>
+            <h3>Resolvemos tus dudas con calma</h3>
+            <p>Te orientamos para que tomes decisiones informadas sobre tu consumo.</p>
+          </figcaption>
+        </figure>
+
+        <button class="slider-btn prev" type="button" aria-label="Imagen anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="slider-btn next" type="button" aria-label="Imagen siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+        <div class="slider-dots"></div>
+        <div class="slider-progress"><span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CÓMO FUNCIONAN LAS RECARGAS ============ -->
+  <section class="section section-alt" id="recargas" aria-labelledby="recargas-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Recargas telefónicas</span>
+        <h2 id="recargas-title">¿Cómo funciona <span class="grad-text">una recarga</span>?</h2>
+        <p>Una recarga es un abono de saldo a una línea prepago. Aunque cada proveedor tiene sus propias reglas, el proceso general suele seguir estos pasos.</p>
+      </div>
+
+      <div class="grid grid-4 steps">
+        <article class="step reveal" style="--d:0s">
+          <div class="num" aria-hidden="true"></div>
+          <h3 style="margin:18px 0 8px">Identifica tu línea</h3>
+          <p>Confirma el número de diez dígitos y el tipo de plan. Un dígito errado puede enviar el saldo a otra línea.</p>
+        </article>
+        <article class="step reveal" style="--d:.1s">
+          <div class="num" aria-hidden="true"></div>
+          <h3 style="margin:18px 0 8px">Elige el valor</h3>
+          <p>Define el monto o el paquete que se ajusta a tu consumo habitual de llamadas, mensajes o datos.</p>
+        </article>
+        <article class="step reveal" style="--d:.2s">
+          <div class="num" aria-hidden="true"></div>
+          <h3 style="margin:18px 0 8px">Confirma la operación</h3>
+          <p>Antes de aceptar, revisa el resumen. Guarda el comprobante o el número de referencia que te entreguen.</p>
+        </article>
+        <article class="step reveal" style="--d:.3s">
+          <div class="num" aria-hidden="true"></div>
+          <h3 style="margin:18px 0 8px">Verifica el abono</h3>
+          <p>El saldo suele reflejarse en pocos minutos, aunque el tiempo puede variar según el canal y el proveedor.</p>
+        </article>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:56px">
+        <article class="card reveal" data-tilt>
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+          <h3>Saldo de recarga</h3>
+          <p>Es el valor monetario que queda disponible en la línea. Con él se pueden consumir servicios por tarifa o adquirir paquetes.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:.1s">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12l8.73-5.04M12 22V12"/></svg></div>
+          <h3>Paquetes</h3>
+          <p>Agrupan minutos, mensajes o datos por un periodo definido. Al terminar ese periodo, lo no utilizado puede vencer.</p>
+        </article>
+        <article class="card reveal" data-tilt style="--d:.2s">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+          <h3>Comprobante</h3>
+          <p>Conservar el soporte de cada recarga facilita cualquier consulta posterior con tu proveedor o con el punto donde la realizaste.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIGENCIAS ============ -->
+  <section class="section" id="vigencias" aria-labelledby="vigencias-title">
+    <div class="container split">
+      <div class="reveal left">
+        <span class="eyebrow">Vigencias</span>
+        <h2 id="vigencias-title">Revisa la <span class="grad-text">vigencia</span> de tu saldo y paquetes</h2>
+        <p class="lead" style="margin-top:16px">La vigencia es el tiempo durante el cual puedes usar un saldo o un paquete. Conocerla te ayuda a planear tu consumo y a reducir la posibilidad de perder beneficios.</p>
+        <ul class="check-list">
+          <li>Consulta la fecha de vencimiento en los canales de atención de tu proveedor: menú del equipo, aplicación, línea de servicio o mensaje de texto.</li>
+          <li>Ten presente que el saldo y cada paquete pueden tener vigencias diferentes.</li>
+          <li>Algunas recargas pueden extender la vigencia del saldo acumulado; verifica si aplica en tu caso.</li>
+          <li>Anota las fechas importantes o activa recordatorios en tu calendario.</li>
+        </ul>
+      </div>
+      <div class="validity-panel reveal right">
+        <h3>Ejemplo ilustrativo</h3>
+        <p>Valores de referencia, no corresponden a ninguna línea real.</p>
+        <div class="meter">
+          <div class="meter-top"><span>Datos del paquete</span><span>12 días restantes</span></div>
+          <div class="meter-bar"><i style="--w:72%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-top"><span>Minutos</span><span>8 días restantes</span></div>
+          <div class="meter-bar"><i style="--w:48%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-top"><span>Saldo de recarga</span><span>25 días restantes</span></div>
+          <div class="meter-bar"><i style="--w:86%"></i></div>
+        </div>
+        <div class="panel-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Cada elemento puede vencer en una fecha distinta.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ESTADO DE LÍNEA ============ -->
+  <section class="section section-alt" id="estado" aria-labelledby="estado-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Estado de la línea</span>
+        <h2 id="estado-title">¿Qué significa el <span class="grad-text">estado de tu línea</span>?</h2>
+        <p>Los nombres pueden variar entre proveedores, pero en general una línea móvil se encuentra en alguno de estos estados.</p>
+      </div>
+      <div class="status-grid">
+        <article class="status reveal">
+          <span class="chip ok">Activa</span>
+          <h3>Línea en uso</h3>
+          <p>Puede realizar y recibir llamadas, mensajes y usar datos según el saldo o los paquetes disponibles.</p>
+        </article>
+        <article class="status reveal" style="--d:.1s">
+          <span class="chip warn">Con restricciones</span>
+          <h3>Servicio limitado</h3>
+          <p>Puede ocurrir por falta de saldo, vencimiento de vigencia o un reporte. Algunas funciones se mantienen, como recibir llamadas.</p>
+        </article>
+        <article class="status reveal" style="--d:.2s">
+          <span class="chip off">Inactiva</span>
+          <h3>Sin servicio</h3>
+          <p>Suele presentarse tras un periodo prolongado sin recargas ni uso. Cada proveedor define sus plazos y condiciones.</p>
+        </article>
+      </div>
+
+      <div class="split reverse" style="margin-top:70px">
+        <div class="reveal right">
+          <span class="eyebrow">Consulta en el día a día</span>
+          <h3 style="font-size:clamp(1.4rem,2.6vw,2rem)">Cómo consultar el estado de una línea</h3>
+          <ul class="check-list">
+            <li>Usa los canales de autogestión de tu proveedor: aplicación, portal web o códigos de consulta indicados por él.</li>
+            <li>Comunícate con la línea de atención al cliente de tu proveedor y ten a mano tu documento de identidad.</li>
+            <li>Revisa los mensajes de texto que recibes del proveedor sobre saldo, vencimientos o cambios.</li>
+            <li>Si tu línea presenta fallas, reinicia el equipo y verifica la cobertura en tu zona antes de solicitar soporte.</li>
+          </ul>
+        </div>
+        <div class="grid grid-2 reveal left">
+          <article class="card" data-tilt>
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+            <h3>Cuida tus datos</h3>
+            <p>Evita compartir claves o códigos que lleguen a tu celular.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+            <h3>Mide tu consumo</h3>
+            <p>Revisar tu uso mensual ayuda a elegir el paquete adecuado.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+            <h3>Recordatorios</h3>
+            <p>Programa avisos antes de cada fecha de vencimiento.</p>
+          </article>
+          <article class="card" data-tilt>
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+            <h3>Guarda soportes</h3>
+            <p>Conserva los comprobantes de tus recargas recientes.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PREGUNTAS FRECUENTES ============ -->
+  <section class="section" id="preguntas" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2 id="faq-title">Dudas <span class="grad-text">comunes</span></h2>
+      </div>
+      <div class="faq">
+        <details class="reveal">
+          <summary>¿Cuánto tarda en reflejarse una recarga?</summary>
+          <p>En muchos casos el saldo se refleja en pocos minutos. Sin embargo, el tiempo puede variar según el canal utilizado, el proveedor y la congestión de la red. Si después de un tiempo prudente no ves el abono, contacta al punto donde la realizaste con tu comprobante.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Qué pasa si recargué a un número equivocado?</summary>
+          <p>La posibilidad de revertir una recarga depende de las políticas del proveedor y del canal donde se hizo. Te sugerimos comunicarte cuanto antes con ese canal y presentar el comprobante para conocer las opciones disponibles.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿El saldo y los paquetes vencen al mismo tiempo?</summary>
+          <p>No necesariamente. El saldo de recarga y cada paquete pueden tener vigencias independientes. Revisa cada una por separado en los canales de tu proveedor.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿NexoRecarga puede consultar el estado de mi línea por mí?</summary>
+          <p>No accedemos a sistemas de operadores ni a información de tu línea. Te explicamos cómo hacer la consulta por tu cuenta en los canales de tu proveedor y te orientamos para interpretar la respuesta.</p>
+        </details>
+        <details class="reveal">
+          <summary>¿Me pedirán datos personales o claves?</summary>
+          <p>No solicitamos contraseñas, claves bancarias ni códigos de verificación. Si recibes un mensaje que dice venir de nosotros pidiendo esa información, no lo respondas y comunícate con nosotros por los datos de contacto de este sitio.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section section-alt" id="contacto" aria-labelledby="contacto-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Contacto</span>
+        <h2 id="contacto-title">Estamos en <span class="grad-text">Usaquén, Bogotá</span></h2>
+        <p>Si tienes preguntas sobre el contenido de este sitio o quieres orientación, escríbenos o visítanos.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-list">
+          <div class="contact-item reveal left">
+            <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><small>Dirección</small><span>Cra. 8 #127-76, Usaquén, Bogotá, Cundinamarca, Colombia</span></div>
+          </div>
+          <div class="contact-item reveal left" style="--d:.1s">
+            <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><small>Teléfono</small><a href="tel:+573010451585">+57 301 045 1585</a></div>
+          </div>
+          <div class="contact-item reveal left" style="--d:.2s">
+            <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+            <div><small>Correo</small><a href="mailto:nexorecarga@gmail.com">nexorecarga@gmail.com</a></div>
+          </div>
+          <div class="contact-item reveal left" style="--d:.3s">
+            <span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></span>
+            <div><small>NIT</small><span>1.001.618.394-1</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" style="padding-top:0;padding-bottom:40px">
+    <div class="container">
+      <div class="cta reveal zoom">
+        <span class="eyebrow">Conócenos</span>
+        <h2>Información ordenada para <span class="grad-text">decidir con tranquilidad</span></h2>
+        <p>Descubre quiénes somos, cómo nació NexoRecarga y cuál es nuestro propósito.</p>
+        <div class="hero-actions">
+          <a href="nosotros.html" class="btn">Sobre nosotros <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          <a href="index.html#contacto" class="btn btn-ghost">Contacto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about reveal">
+      <a class="brand" href="index.html" aria-label="NexoRecarga, ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="bmf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1450d2"/><stop offset="1" stop-color="#10a06d"/></linearGradient></defs>
+          <rect x="1" y="1" width="46" height="46" rx="14" fill="url(#bmf)"/>
+          <g class="bars" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M14 34v-6"/><path d="M21 34V23"/><path d="M28 34V18"/><path d="M35 34V13"/></g>
+        </svg>
+        <span class="brand-text">Nexo<b>Recarga</b></span>
+      </a>
+      <p>Información clara y ordenada sobre recargas telefónicas, vigencias y estado de líneas móviles, pensada para el día a día.</p>
+      <div class="socials" aria-label="Redes sociales">
+        <a href="https://wa.me/573010451585" aria-label="Escríbenos por chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="reveal" style="--d:.1s">
+      <h4>Navegación</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#recargas">Cómo funcionan</a></li>
+        <li><a href="index.html#vigencias">Vigencias</a></li>
+        <li><a href="index.html#estado">Estado de línea</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <div class="reveal" style="--d:.2s">
+      <h4>Legal</h4>
+      <ul class="footer-links">
+        <li><a href="politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="politica-reembolso.html">Políticas de reembolso</a></li>
+        <li><a href="terminos-condiciones.html">Términos y condiciones</a></li>
+        <li><a href="terminos-devoluciones.html">Términos de devoluciones</a></li>
+        <li><a href="garantias.html">Garantías</a></li>
+        <li><a href="tratamiento-datos.html">Tratamiento de datos</a></li>
+      </ul>
+    </div>
+
+    <div class="reveal" style="--d:.3s">
+      <h4>Datos de contacto</h4>
+      <ul class="footer-contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Cra. 8 #127-76, Usaquén, Bogotá, Cundinamarca, Colombia</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+573010451585">+57 301 045 1585</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><a href="mailto:nexorecarga@gmail.com">nexorecarga@gmail.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg><span>NIT: 1.001.618.394-1</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>Representante legal: Juliana Ardila Florez</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© <span data-year>2026</span> <b>NexoRecarga</b>. Todos los derechos reservados. NIT 1.001.618.394-1.</p>
+      <p>Representante legal: <b>Juliana Ardila Florez</b></p>
+      <p class="footer-disclaimer">NexoRecarga es un sitio de carácter informativo e independiente. No está vinculado a operadores de telefonía móvil ni actúa en su nombre. Los nombres de planes, tarifas y condiciones dependen de cada proveedor y pueden cambiar; te sugerimos confirmarlos en los canales de atención de tu operador.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#main" class="to-top" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<script src="script.js"></script>
+</body>
+</html>
